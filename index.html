@@ -241,7 +241,7 @@ function detail(S){
 }
 function setMode(m){mode=m;["all","strong"].forEach(k=>$("b-"+k).setAttribute("aria-pressed",String(k===m)));draw()}
 $("b-all").addEventListener("click",()=>setMode("all"));$("b-strong").addEventListener("click",()=>setMode("strong"));
-fetch("data.json").then(r=>r.json()).then(d=>{D=d;
+fetch("data.json",{cache:"no-cache"}).then(r=>r.json()).then(d=>{D=d;
  $("title").innerHTML=esc(d.headline[0])+"<em>"+esc(d.headline[1])+"</em>";$("lede").textContent=d.lede;
  $("figs").innerHTML=d.figs.map(f=>`<div class="fg"><b${f[0]==="0"?' class="z"':""}>${esc(f[0])}</b><span>${esc(f[1])}</span></div>`).join("");
  $("find").innerHTML=d.findings.map(f=>`<div class="nc"><i></i><h3>${esc(f[0])}</h3><p>${esc(f[1])}</p></div>`).join("");
