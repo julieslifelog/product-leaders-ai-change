@@ -1,8 +1,8 @@
-# AI PM change leaders job map
+# Product leaders leading AI change: a job map from 150 Growth Podcast episodes
 
 A job map for one seat: the head of a function changing how that function works, mostly towards working with AI. Each step shows the advice guests on The Growth Podcast gave for it, and the moments they said it went wrong.
 
-**View it:** https://julieslifelog.github.io/ai-pm-change-leaders-job-map/
+**View it:** https://julieslifelog.github.io/product-leaders-ai-change/
 
 ## What's in it
 - 19 steps of the job, written solution-free in the Outcome-Driven Innovation style. They are my interpretation, a hypothesis to test with people doing the job.
