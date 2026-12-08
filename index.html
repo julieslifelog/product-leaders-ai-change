@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI PM change leaders job map</title>
+<meta name="claude:search" content="A horizontal job map for a product leader changing how their function works. Above the line, columns show how much podcast advice lands on each of 19 steps; below the line, how often guests say that step went wrong. Click a step to read the advice and the struggles, with links to the episode moment. Opens with a short illustrated introduction to jobs to be done and Outcome-Driven Innovation. Also called a JTBD job map, an opportunity map or a gap map.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,400..800;1,400..800&display=swap" rel="stylesheet">
+<style>
+/* VOICE work, in Julie Pechony Jones's brand: calm, declarative, evidence first
+   IDEA the job as a horizon line: advice rises above each step, struggles hang below it, the mismatch is the finding
+   PICTURE one white card: 8 phase bands across, 20 step columns, cobalt/indigo advice up, pink struggles down
+   COLOUR navy ink, ground #f6f6fa, white cards, cobalt (AI) and indigo (other) advice, pink struggles, navy findings section
+   TYPE Figtree throughout: headings 500 with the key phrase in 800
+   LAYOUT ground hero and figures, full-width map card, detail card in two columns, navy findings and footer; phone scrolls the map sideways */
+:root{color-scheme:light;--navy:#16213e;--navy-card:#222e52;--cobalt:#2f5bff;--cobalt-light:#9db2ff;--indigo:#5e5fa3;--indigo-light:#b7b8d9;--pink:#f9b8cf;--pink-deep:#ef8db0;--ground:#f6f6fa;--white:#fff;--body:#4a5373;--on-navy:#e1e6f5;--line:#d5d8e8;--thumb:#eef0fa;--f:"Figtree",system-ui,-apple-system,"Segoe UI",sans-serif}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--ground);color:var(--navy);font:17px/1.6 var(--f);-webkit-font-smoothing:antialiased;overflow-x:clip}
+.sec{padding:clamp(48px,7vw,96px) max(5vw,20px)}
+.wrap{max-width:1280px;margin:0 auto}
+.eb{font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--cobalt);margin:0 0 14px}
+h1{font-weight:500;font-size:clamp(32px,4.4vw,54px);line-height:1.05;letter-spacing:-.03em;margin:0 0 14px;max-width:24ch;text-wrap:balance}
+h1 em,h2 em{font-style:normal;font-weight:800;color:var(--indigo)}
+.lead{font-size:19px;line-height:1.55;color:var(--body);max-width:66ch;margin:0}
+.figs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;margin-top:36px}
+.fg{background:var(--white);border-radius:24px;padding:22px 26px}
+.fg b{display:block;font-weight:800;font-size:clamp(28px,3.2vw,38px);line-height:1.05;letter-spacing:-.02em;white-space:nowrap}
+.fg b.z{color:var(--indigo)}
+.fg span{display:block;margin-top:6px;font-size:15.5px;color:var(--body)}
+.wht{background:var(--white)}
+.xh{font-weight:500;font-size:clamp(30px,3.8vw,46px);line-height:1.06;letter-spacing:-.03em;margin:0 0 36px;max-width:22ch}
+.tri{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.xc{background:var(--ground);border-radius:24px;padding:28px}
+.xc h3{font-weight:800;font-size:22px;letter-spacing:-.01em;margin:14px 0 8px}
+.xc p,.use p{margin:0;font-size:16px;color:var(--body)}
+.use b,.flow b{color:var(--navy)}
+.ic{display:inline-grid;place-items:center;width:52px;height:52px;border-radius:16px;background:var(--thumb);color:var(--cobalt);flex:none}
+.ic svg{width:28px;height:28px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.xs{font-weight:700;font-size:22px;letter-spacing:-.01em;margin:48px 0 18px;color:var(--navy)}
+.flow{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:16px;counter-reset:f}
+.flow li{position:relative;display:flex;flex-direction:column;gap:6px;padding-right:12px}
+.flow li:not(:last-child)::after{content:"";position:absolute;top:26px;left:64px;right:0;height:2px;background:var(--line)}
+.flow b{font-size:17px;line-height:1.25;margin-top:6px}
+.flow span{font-size:15px;color:var(--body);line-height:1.45}
+.use>div{display:flex;gap:14px;align-items:flex-start}
+.skip{margin-top:28px;background:var(--ground);border-radius:16px;padding:18px 22px;font-size:15px;color:var(--body);max-width:900px}
+.skip>b{color:var(--navy)}.skip p{margin:8px 0 0}
+.skip ul{margin:8px 0 0;padding-left:1.2em}.skip li{margin:3px 0}.skip li b{color:var(--navy)}
+.xn{margin:36px 0 0;font-size:14px;color:var(--body);max-width:80ch}
+@media(max-width:900px){.tri{grid-template-columns:1fr}.flow{grid-template-columns:1fr 1fr}.flow li::after{display:none}}
+@media(max-width:520px){.flow{grid-template-columns:1fr}}
+.readb{margin:0 0 28px}
+.readb .rh{font-weight:700;font-size:22px;letter-spacing:-.01em;margin:0 0 16px}
+.readb .rl{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;counter-reset:r}
+.readb .rl li{counter-increment:r;font-size:15px;color:var(--body);line-height:1.5}
+.readb .rl li::before{content:counter(r);display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--navy);color:var(--white);font-weight:800;font-size:14px;margin-bottom:10px}
+.readb b{color:var(--navy)}
+.readb .sw{margin:0 4px 0 2px}
+.bar2{display:flex;flex-wrap:wrap;align-items:center;gap:10px 20px;padding:14px 28px;border-bottom:1px solid var(--line)}
+.lg{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:14px;color:var(--body)}
+.bar2 .ctl{margin-left:auto}
+@media(max-width:1000px){.readb .rl{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.readb .rl{grid-template-columns:1fr}.bar2{padding:12px 20px}.bar2 .ctl{margin-left:0}}
+.card{background:var(--white);border-radius:24px;margin-top:24px;overflow:hidden}
+.key{display:flex;flex-wrap:wrap;gap:8px 20px;padding:18px 28px;font-size:14px;color:var(--body);align-items:center;border-bottom:1px solid var(--line)}
+.sw{display:inline-block;width:14px;height:10px;border-radius:5px;margin-right:7px}
+.dot{display:inline-block;width:10px;height:10px;border-radius:50%;background:var(--pink-deep);margin-right:7px}
+.read{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 24px;padding:22px 28px;border-bottom:1px solid var(--line)}
+.rh{grid-column:1/-1;font-weight:700;font-size:20px;letter-spacing:-.01em;margin:0}
+.rl{margin:0;padding-left:1.3em;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px 28px;font-size:15px;color:var(--body)}
+.rl b{color:var(--navy)}
+.rl .sw{margin:0 4px 0 2px;vertical-align:0}
+.read .ctl{align-self:end;margin:0}
+@media(max-width:900px){.read{grid-template-columns:1fr}.rl{grid-template-columns:1fr}}
+.ctl{margin-left:auto;display:flex;gap:8px;flex-wrap:wrap}
+.ctl button{font:600 15px/1.2 var(--f);min-height:44px;padding:10px 18px;border-radius:16px;border:1px solid var(--line);background:var(--white);color:var(--navy);cursor:pointer}
+.ctl button:hover{border-color:var(--cobalt)}
+.ctl button[aria-pressed=true]{background:var(--cobalt);border-color:var(--cobalt);color:var(--white)}
+:focus-visible{outline:3px solid var(--cobalt);outline-offset:3px;border-radius:4px}
+.scroll{overflow-x:auto;padding:8px 20px 22px}
+.hm{display:grid;min-width:1100px;column-gap:2px;grid-template-rows:auto 250px auto 110px}
+.axis{font-size:13px;color:var(--body);line-height:1.3;padding-right:8px}
+.axis.up{grid-row:2;align-self:end;padding-bottom:4px}
+.axis.dn{grid-row:4;align-self:start;padding-top:4px}
+.phb{grid-row:1;font-size:11px;font-weight:700;letter-spacing:.04em;font-size:10.5px;text-transform:uppercase;color:var(--navy);border-top:3px solid var(--navy);padding:8px 2px 10px;margin-right:6px}
+.phb.o{color:var(--body);border-top-color:var(--line)}
+.col{display:contents}
+.up,.dn,.lab{cursor:pointer;border-radius:10px}
+.up{grid-row:2;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;padding:0 6px}
+.up .n{font-weight:800;font-size:15px;font-variant-numeric:tabular-nums;margin-bottom:4px}
+.stk{width:100%;max-width:40px;display:flex;flex-direction:column-reverse;border-radius:6px 6px 0 0;overflow:hidden}
+.stk s{display:block;text-decoration:none}
+.a{background:var(--cobalt)}.aw{background:var(--cobalt-light)}.c{background:var(--indigo)}.cw{background:var(--indigo-light)}
+.lab{grid-row:3;border-top:2px solid var(--navy);padding:8px 1px;text-align:center;font-size:11.5px;letter-spacing:-.01em;line-height:1.25;font-weight:600}
+.lab i{display:block;font-style:normal;font-weight:400;color:var(--body);font-variant-numeric:tabular-nums}
+.lab.hot{background:color-mix(in srgb,var(--pink) 45%,white)}
+.dn{grid-row:4;display:flex;flex-direction:column;align-items:center;padding:0 6px}
+.dn .bar{width:100%;max-width:40px;background:var(--pink-deep);border-radius:0 0 6px 6px}
+.dn .n{font-weight:700;font-size:14px;color:var(--body);margin-top:4px;font-variant-numeric:tabular-nums}
+.sel{background:var(--thumb)}
+.lab.sel{background:var(--thumb)}.lab.hot.sel{background:color-mix(in srgb,var(--pink) 60%,white)}
+.hint{display:none;font-size:13px;color:var(--body);padding:0 28px 14px}
+.dt{background:var(--white);border-radius:24px;padding:32px;margin-top:24px}
+.dt h2{font-weight:800;font-size:28px;line-height:1.15;letter-spacing:-.02em;margin:0 0 6px}
+.dt .meta{color:var(--body);margin:0 0 14px;font-size:16px}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px}
+.two h3{font-weight:700;font-size:20px;letter-spacing:-.01em;margin:0 0 4px}
+.it{border-top:1px solid var(--line);padding:12px 0}
+.it p{margin:2px 0;font-size:15.5px}
+.tag{display:inline-block;font-size:12.5px;line-height:1.5;padding:1px 9px;border-radius:999px;background:var(--thumb);color:var(--body);margin:4px 4px 0 0}
+.tag.m{background:var(--cobalt);color:var(--white)}
+.tag.p{background:var(--pink);color:var(--navy)}
+.it a{color:var(--cobalt);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.22em;font-size:14px}
+.it a:hover{text-decoration-thickness:2px;color:var(--navy)}
+.why{display:block;font-size:13.5px;color:var(--body);font-style:italic;margin-top:4px}
+.gt{font-weight:800;font-size:20px;color:var(--indigo);margin:8px 0 4px}
+.gap>p{max-width:72ch}
+.ll{margin:6px 0 0;padding-left:1.2em;font-size:15.5px}.ll li{margin:4px 0}
+.note{font-size:13.5px;color:var(--body);font-style:italic;margin-top:8px}
+.q{margin-top:24px;background:var(--navy);color:var(--white);border-radius:16px;padding:20px 24px;font-size:20px;font-weight:700;line-height:1.35}
+.q span{display:block;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--pink);font-weight:700;margin-bottom:6px}
+.empty{color:var(--body);font-size:15.5px}
+.navy{background:var(--navy);color:var(--white)}
+.navy .eb{color:var(--pink)}
+.navy h2{font-weight:500;font-size:clamp(30px,3.6vw,44px);line-height:1.08;letter-spacing:-.03em;margin:0 0 40px;max-width:24ch}
+.navy h2 em{color:var(--pink)}
+.cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.nc{background:var(--navy-card);border-radius:24px;padding:28px;display:flex;flex-direction:column;gap:14px}
+.nc i{display:block;width:40px;height:8px;border-radius:4px;background:var(--pink)}
+.nc h3{font-weight:800;font-size:22px;line-height:1.25;letter-spacing:-.01em;margin:0}
+.nc p{margin:0;color:var(--on-navy);font-size:16px}
+.foot{margin-top:56px;padding-top:24px;border-top:1px solid var(--navy-card);font-size:14px;color:var(--on-navy);max-width:80ch}
+.by{display:flex;align-items:center;gap:16px;margin-top:32px;padding-top:24px;border-top:1px solid var(--navy-card);color:var(--on-navy);font-size:14px}
+.by img{width:64px;height:76px;object-fit:cover;border-radius:32px 32px 6px 6px;background:var(--indigo)}
+.by b{display:block;font-weight:800;color:#fff;font-size:16px}
+.by a{color:var(--pink);text-decoration:underline;text-underline-offset:.22em}
+.foot a{color:var(--pink);text-decoration:underline;text-underline-offset:.22em}
+@media(min-width:1000px){.figs,.cols{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(max-width:720px){.sec{padding-inline:20px}.read{padding:18px 20px}.ctl{margin-left:0}.hint{display:block;padding:0 20px 10px}.dt{padding:24px}.two{grid-template-columns:1fr}.fg{padding:20px 22px}}
+@media(max-width:520px){.figs,.cols{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:no-preference){.stk s,.dn .bar{transition:height .3s ease}}
+</style></head><body>
+<section class="sec"><div class="wrap">
+<p class="eb">Growth Podcast analysis · job map 1</p>
+<h1 id="title">Where podcast advice lands on changing how a function works</h1>
+<p class="lead" id="lede">Loading the map…</p>
+<div class="figs" id="figs"></div>
+</div></section>
+<section class="sec wht" id="intro"><div class="wrap">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="i-target" viewBox="0 0 32 32"><circle cx="16" cy="16" r="11"/><circle cx="16" cy="16" r="6"/><circle cx="16" cy="16" r="1.6" fill="currentColor"/></symbol>
+<symbol id="i-steps" viewBox="0 0 32 32"><path d="M4 26h7v-6h7v-6h7V8h3"/><circle cx="28" cy="8" r="1.6" fill="currentColor"/></symbol>
+<symbol id="i-map" viewBox="0 0 32 32"><path d="M4 8l7-3 10 3 7-3v19l-7 3-10-3-7 3z"/><path d="M11 5v19M21 8v19"/></symbol>
+<symbol id="i-mic" viewBox="0 0 32 32"><rect x="12" y="4" width="8" height="15" rx="4"/><path d="M8 15a8 8 0 0 0 16 0M16 23v5M11 28h10"/></symbol>
+<symbol id="i-quote" viewBox="0 0 32 32"><path d="M6 8h20v13H14l-6 5v-5H6z"/><path d="M11 13h10M11 17h6"/></symbol>
+<symbol id="i-pin" viewBox="0 0 32 32"><path d="M16 28s-8-8-8-14a8 8 0 0 1 16 0c0 6-8 14-8 14z"/><circle cx="16" cy="14" r="3"/></symbol>
+<symbol id="i-check" viewBox="0 0 32 32"><circle cx="16" cy="16" r="11"/><path d="M11 16.5l3.5 3.5 7-8"/></symbol>
+<symbol id="i-link" viewBox="0 0 32 32"><path d="M13 19l6-6"/><path d="M14 9l2-2a5 5 0 0 1 7 7l-2 2M18 23l-2 2a5 5 0 0 1-7-7l2-2"/></symbol>
+<symbol id="i-search" viewBox="0 0 32 32"><circle cx="14" cy="14" r="8"/><path d="M20 20l7 7"/></symbol>
+<symbol id="i-flag" viewBox="0 0 32 32"><path d="M8 28V5M8 6h15l-3 5 3 5H8"/></symbol>
+<symbol id="i-play" viewBox="0 0 32 32"><circle cx="16" cy="16" r="11"/><path d="M13.5 11.5l7 4.5-7 4.5z"/></symbol>
+</defs></svg>
+<p class="eb">New to jobs to be done? Start here</p>
+<h2 class="xh">A map of the work <em>behind the change</em></h2>
+<div class="tri">
+<div class="xc"><span class="ic"><svg><use href="#i-target"/></svg></span><h3>Jobs to be done</h3><p>People take on products, methods and advice to get a job done. The job stays stable while the tools around it change, which makes it a steady lens in a fast-moving field like AI.</p></div>
+<div class="xc"><span class="ic"><svg><use href="#i-steps"/></svg></span><h3>Outcome-Driven Innovation</h3><p>ODI, developed by Tony Ulwick at Strategyn, breaks a job into the steps that take it from start to finish, grouped into eight phases from define to conclude. Needs are then found step by step, which shows where people struggle.</p></div>
+<div class="xc"><span class="ic"><svg><use href="#i-map"/></svg></span><h3>This job map</h3><p>The job here is changing how a function works, seen from a product leader's seat, while AI reshapes how their teams build. The steps hold for any function. The advice comes from product leaders and founders on the podcast. It shows the steps of that job, the pinch points, and what podcast guests advise for the team and organisation side of the change.</p></div>
+</div>
+<h3 class="xs">How it was made</h3>
+<ol class="flow">
+<li><span class="ic"><svg><use href="#i-mic"/></svg></span><b>150 of 166 episodes</b><span>of The Growth Podcast with product leaders, founders and practitioners</span></li>
+<li><span class="ic"><svg><use href="#i-quote"/></svg></span><b>2,730 claims, 537 frameworks</b><span>extracted, with every quote checked against the transcript</span></li>
+<li><span class="ic"><svg><use href="#i-pin"/></svg></span><b>489 placed</b><span>on the 19 steps where they help, or where guests say things went wrong</span></li>
+<li><span class="ic"><svg><use href="#i-check"/></svg></span><b>Graded by fit</b><span>against a three-test rubric, with a blind second grader checking 159 items</span></li>
+<li><span class="ic"><svg><use href="#i-link"/></svg></span><b>Linked to the source</b><span>each item opens the episode at the moment it was said</span></li>
+</ol>
+<div class="skip"><b>16 episodes were not processed.</b><ul><li><b>13</b> are about job search, interviews and promotion, outside this topic.</li><li><b>3</b> are the host alone, with no guest.</li></ul><p>28 episodes had unreliable speaker names in the transcript. The speaker was worked out from what was said, and 3 where host and guest could not be separated carry a <span class="tag">speaker unclear</span> tag.</p></div>
+<h3 class="xs">How to use it</h3>
+<div class="tri use">
+<div><span class="ic"><svg><use href="#i-search"/></svg></span><p><b>Find your step.</b> Start where your own change is today, from naming the gap through to handing over.</p></div>
+<div><span class="ic"><svg><use href="#i-flag"/></svg></span><p><b>Look for pinch points.</b> Pink steps are where guests struggle at least as often as they get advice.</p></div>
+<div><span class="ic"><svg><use href="#i-play"/></svg></span><p><b>Hear it first-hand.</b> Follow the link and listen to the guest before you act on a paraphrase.</p></div>
+</div>
+<p class="xn">The steps are our interpretation of the job, a hypothesis to test with people doing it. The advice is the guests' experience, paraphrased in our words.</p>
+</div></section>
+<section class="sec" style="padding-top:clamp(40px,5vw,72px)"><div class="wrap">
+<p class="eb">The map</p>
+<div class="readb"><h2 class="rh">How to read the map</h2><ol class="rl"><li><b>Each column is one step</b> of the job, left to right from deciding to change through to handing over, grouped into eight phases.</li><li><b>Above the line: advice</b> from guests that fits the step. <i class="sw" style="background:var(--cobalt)"></i>about AI, <i class="sw" style="background:var(--indigo)"></i>other change<span id="relkey"></span>. The tallest bar is <span id="kA">80</span> pieces.</li><li><b>Below the line: struggles</b>, moments where a guest said the step went wrong. <i class="sw" style="background:var(--pink-deep)"></i>The longest bar is <span id="kP">10</span>. The two halves have different rulers, so compare steps within a half and use the numbers to compare across.</li><li><b>A pink step name</b> <i class="sw" style="background:color-mix(in srgb,var(--pink) 45%,white)"></i>marks a gap: guests struggle there at least as often as they get advice. Click any step to read both sides.</li></ol></div>
+<div class="card" style="margin-top:8px">
+<div class="bar2"><div class="lg"><span><i class="sw" style="background:var(--cobalt)"></i>AI advice</span><span><i class="sw" style="background:var(--indigo)"></i>Other advice</span><span id="relkey2"></span><span><i class="sw" style="background:var(--pink-deep)"></i>Struggles</span><span><i class="sw" style="background:color-mix(in srgb,var(--pink) 45%,white)"></i>Gap step</span></div><div class="ctl" role="group" aria-label="Show"><button id="b-strong" aria-pressed="true">Strong fit</button><button id="b-all" aria-pressed="false">Include related advice</button></div></div>
+<p class="hint">Scroll sideways to see the whole job.</p>
+<div class="scroll"><div class="hm" id="map"></div></div></div>
+<div id="detail"></div>
+</div></section>
+<section class="sec navy"><div class="wrap">
+<p class="eb">What the map shows</p>
+<h2>Four readings, <em>to test against practice</em></h2>
+<div class="cols" id="find"></div>
+<p class="foot">Advice and struggles from <a href="https://www.news.aakashg.com" target="_blank" rel="noopener">The Growth Podcast with Aakash Gupta</a>, paraphrased in our words with links to the moment in each episode. Advice and struggles use separate scales: the tallest advice bar and the longest struggle bar are each set to their own maximum, shown beside the chart. All struggles are shown; advice shows strong fits unless related advice is switched on. Fit is graded against a three-test rubric, and a second grader checked a sample. AI colouring uses each claim's lens, and a keyword match for frameworks. The job map and every placement are our interpretation, a field hypothesis not yet checked with people doing the job.</p>
+<div class="by"><img src="julie.jpg" alt="Julie Pechony Jones"><div><b>Made by Julie Pechony Jones</b>Product and discovery leader. <a href="https://juliepjones.co" target="_blank" rel="noopener">juliepjones.co</a></div></div>
+</div></section>
+<script>
+{
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const $=id=>document.getElementById(id);
+const PH=["define","locate","prepare","confirm","execute","monitor","modify","conclude"];
+const WHO={owns:"Owns",shared:"Shared with",depends_on_others:"Depends on"};
+let D=null,mode="strong",open="s01";
+const keep=x=>x.pain||mode==="all"||x.fit==="strong";
+function stats(sid){const xs=D.items.filter(x=>x.s===sid&&keep(x));const adv=xs.filter(x=>!x.pain),pain=xs.filter(x=>x.pain);const g=f=>adv.filter(f).length;
+ return{adv,pain,aS:g(x=>x.ai&&x.fit==="strong"),aW:g(x=>x.ai&&x.fit!=="strong"),cS:g(x=>!x.ai&&x.fit==="strong"),cW:g(x=>!x.ai&&x.fit!=="strong")}}
+function draw(){
+ const all=[...D.steps,...D.anc],S=Object.fromEntries(all.map(s=>[s.id,stats(s.id)]));
+ const mA=Math.max(1,...all.map(s=>S[s.id].adv.length)),mP=Math.max(1,...all.map(s=>S[s.id].pain.length));
+ const UPH=210,DNH=64;
+ let h=`<div class="axis up" style="grid-column:1">Advice ↑<br>tallest = ${mA}</div><div class="axis dn" style="grid-column:1">Struggles ↓<br>longest = ${mP}</div>`;
+ let c=2;
+ PH.forEach(ph=>{const n=D.steps.filter(s=>s.phase===ph).length;if(!n)return;h+=`<div class="phb" style="grid-column:${c}/span ${n}">${ph}</div>`;c+=n});
+ h+=`<div class="phb o" style="grid-column:${c}/span ${D.anc.length}">Outside</div>`;
+ const order=[...PH.flatMap(ph=>D.steps.filter(s=>s.phase===ph)),...D.anc];
+ order.forEach((st,i)=>{const t=S[st.id],col=i+2,na=t.adv.length,np=t.pain.length,px=v=>(v/mA*UPH).toFixed(1)+"px",sel=open===st.id?" sel":"",hot=np>0&&np>=na?" hot":"";
+  const a=`data-s="${esc(st.id)}"`;
+  h+=`<div class="up${sel}" ${a} style="grid-column:${col}"><span class="n">${na}</span><div class="stk"><s class="a" style="height:${px(t.aS)}"></s><s class="aw" style="height:${px(t.aW)}"></s><s class="c" style="height:${px(t.cS)}"></s><s class="cw" style="height:${px(t.cW)}"></s></div></div>`;
+  h+=`<div class="lab${hot}${sel}" ${a} style="grid-column:${col}" tabindex="0" role="button" aria-expanded="${open===st.id}" aria-label="${esc(st.name)}: ${na} advice, ${np} struggles"><i>${st.order??"·"}</i>${esc(st.short)}</div>`;
+  h+=`<div class="dn${sel}" ${a} style="grid-column:${col}"><div class="bar" style="height:${(np/mP*DNH).toFixed(1)}px"></div><span class="n">${np||""}</span></div>`;
+ });
+ $("kA").textContent=mA;$("kP").textContent=mP;$("relkey").textContent=mode==="all"?", lighter shades for related advice":"";$("relkey2").innerHTML=mode==="all"?'<i class="sw" style="background:var(--cobalt-light)"></i>Related advice':"";
+ $("map").style.gridTemplateColumns=`4.6em repeat(${order.length},minmax(0,1fr))`;
+ $("map").innerHTML=h;
+ $("map").querySelectorAll("[data-s]").forEach(el=>{const go=()=>{open=open===el.dataset.s?null:el.dataset.s;draw();if(open)$("detail").scrollIntoView({block:"nearest",behavior:"smooth"})};el.addEventListener("click",go);el.addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();go()}})});
+ detail(S);
+}
+const item=x=>`<div class="it"><p>${x.type==="framework"?`<b>${esc(x.name)}.</b> `:""}${esc(x.text)}</p><p><span class="tag${x.fit==="strong"?" m":""}">${x.fit==="strong"?"strong fit":"related"}</span><span class="tag${x.pain?" p":""}">${x.type==="framework"?esc(x.origin)+" framework":esc(x.kind)}</span>${x.ev?`<span class="tag">${esc(x.ev.replace("_"," "))}</span>`:""}${x.ai?'<span class="tag">AI</span>':""}${x.low?'<span class="tag">speaker unclear</span>':""}${x.reason?`<span class="why">${esc(x.reason)}</span>`:""} <a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.guest)}, ${esc(x.date)} ›</a></p></div>`;
+const ord=(a,b)=>(a.fit==="strong"?0:1)-(b.fit==="strong"?0:1)||(b.type==="framework")-(a.type==="framework")||a.date.localeCompare(b.date);
+function detail(S){
+ if(!open){$("detail").innerHTML="";return}
+ const st=[...D.steps,...D.anc].find(s=>s.id===open),t=S[open];
+ const G=(D.gaps||{})[open];
+ if(G){const byId=Object.fromEntries(D.items.map(x=>[x.uid,x]));
+  $("detail").innerHTML=`<div class="dt gap"><h2>${st.order?esc(st.order)+". ":""}${esc(st.name)}</h2><p class="meta">${esc(st.description)}</p><p class="gt">${esc(G.title)}</p><p>${esc(G.pattern)}</p><div class="two"><div><h3>Why stopping matters</h3><p>${esc(G.why)}</p><h3 style="margin-top:18px">What it can look like</h3><ul class="ll">${G.looks_like.map(l=>`<li>${esc(l)}</li>`).join("")}</ul><p class="note">Our interpretation, not from the podcast.</p></div><div><h3>What comes closest in the podcast</h3>${G.closest.map(u=>byId[u]).filter(Boolean).map(x=>{const o=[...D.steps,...D.anc].find(z=>z.id===x.s);return item(x).replace(/<span class="tag( m)?">(strong fit|related)<\/span>/,`<span class="tag">placed on step ${esc(o.order)}, ${esc(o.short)}</span>`)}).join("")}</div></div><div class="q"><span>A question to take away</span>${esc(G.question)}</div></div>`;return}
+ $("detail").innerHTML=`<div class="dt"><h2>${st.order?esc(st.order)+". ":""}${esc(st.name)}</h2><p class="meta">${esc(st.description)} ${WHO[st.who_acts.value]}${st.who_acts.parties.length?" "+esc(st.who_acts.parties.join(", ")):""}.</p><div class="two"><div><h3>Where it went wrong (${t.pain.length})</h3>${[...t.pain].sort(ord).map(item).join("")||'<p class="empty">No guest describes this step going wrong.</p>'}</div><div><h3>Advice (${t.adv.length})</h3>${[...t.adv].sort(ord).map(item).join("")||'<p class="empty">No advice lands here.</p>'}</div></div></div>`;
+}
+function setMode(m){mode=m;["all","strong"].forEach(k=>$("b-"+k).setAttribute("aria-pressed",String(k===m)));draw()}
+$("b-all").addEventListener("click",()=>setMode("all"));$("b-strong").addEventListener("click",()=>setMode("strong"));
+fetch("data.json").then(r=>r.json()).then(d=>{D=d;
+ $("title").innerHTML=esc(d.headline[0])+"<em>"+esc(d.headline[1])+"</em>";$("lede").textContent=d.lede;
+ $("figs").innerHTML=d.figs.map(f=>`<div class="fg"><b${f[0]==="0"?' class="z"':""}>${esc(f[0])}</b><span>${esc(f[1])}</span></div>`).join("");
+ $("find").innerHTML=d.findings.map(f=>`<div class="nc"><i></i><h3>${esc(f[0])}</h3><p>${esc(f[1])}</p></div>`).join("");
+ draw();
+}).catch(()=>{$("lede").textContent="The map data could not be loaded."});
+}
+</script></body></html>
