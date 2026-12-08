@@ -1,4 +1,6 @@
-# Product leaders leading AI change: a job map from 150 Growth Podcast episodes
+# Product leaders on the battlefield of AI change: a collection of lessons learned
+
+*Viewed through the jobs to be done lens*
 
 A job map for one seat: the head of a function changing how that function works, mostly towards working with AI. Each step shows the advice guests on The Growth Podcast gave for it, and the moments they said it went wrong.
 
